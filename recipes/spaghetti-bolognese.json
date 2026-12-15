@@ -1,0 +1,79 @@
+{
+    "overview": {
+        "title": "Spaghetti Bolognese",
+        "courses": "Main Dish",
+        "categories": [
+            "Italian",
+            "Pasta"
+        ],
+        "source": "",
+        "serving-size": 6,
+        "preparation-time": "15 minutes",
+        "cooking-time": "45 minutes"
+    },
+    "ingredients": {
+        "olive-oil": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "onion": {
+            "amount": 1,
+            "unit": "",
+            "note": "finely diced"
+        },
+        "carrot": {
+            "amount": 1,
+            "unit": "",
+            "note": "finely diced"
+        },
+        "garlic": {
+            "amount": 3,
+            "unit": "cloves",
+            "note": "minced"
+        },
+        "ground-beef": {
+            "amount": 1,
+            "unit": "lb",
+            "note": ""
+        },
+        "crushed-tomatoes": {
+            "amount": 1,
+            "unit": "can",
+            "note": "28 oz"
+        },
+        "tomato-paste": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "dried-oregano": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "salt": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "spaghetti": {
+            "amount": 1,
+            "unit": "lb",
+            "note": ""
+        },
+        "parmesan-cheese": {
+            "amount": 0,
+            "unit": "",
+            "note": "grated, for serving"
+        }
+    },
+    "directions": [
+        "1. Heat the oil in a large pan over medium heat. Cook the onion and carrot until soft, about 6 minutes.",
+        "2. Add the garlic and cook for 1 minute, then add the beef and cook until browned, breaking it up as it cooks.",
+        "3. Stir in the crushed tomatoes, tomato paste, oregano and salt. Simmer on low for 30 minutes, stirring now and then.",
+        "4. Meanwhile, boil the spaghetti in salted water until al dente and drain.",
+        "5. Toss the spaghetti with the sauce and serve topped with parmesan."
+    ],
+    "notes": ""
+}

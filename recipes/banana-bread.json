@@ -1,0 +1,69 @@
+{
+    "overview": {
+        "title": "Banana Bread",
+        "courses": "Dessert",
+        "categories": [
+            "Bread",
+            "Baking"
+        ],
+        "source": "",
+        "serving-size": 10,
+        "preparation-time": "15 minutes",
+        "cooking-time": "60 minutes"
+    },
+    "ingredients": {
+        "ripe-bananas": {
+            "amount": 3,
+            "unit": "",
+            "note": "mashed"
+        },
+        "butter": {
+            "amount": 0.33,
+            "unit": "cup",
+            "note": "melted"
+        },
+        "sugar": {
+            "amount": 0.75,
+            "unit": "cup",
+            "note": ""
+        },
+        "egg": {
+            "amount": 1,
+            "unit": "",
+            "note": "beaten"
+        },
+        "vanilla": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "baking-soda": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "salt": {
+            "amount": 0.25,
+            "unit": "tsp",
+            "note": ""
+        },
+        "flour": {
+            "amount": 1.5,
+            "unit": "cups",
+            "note": ""
+        },
+        "walnuts": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": "chopped, optional"
+        }
+    },
+    "directions": [
+        "1. Preheat the oven to 350 degrees F and grease a 9x5 inch loaf pan.",
+        "2. Mix the mashed bananas and melted butter in a large bowl.",
+        "3. Stir in the sugar, egg and vanilla, then the baking soda and salt.",
+        "4. Fold in the flour until just combined, then the walnuts if using.",
+        "5. Pour into the pan and bake for 55 to 65 minutes, until a toothpick comes out clean. Cool before slicing."
+    ],
+    "notes": ""
+}

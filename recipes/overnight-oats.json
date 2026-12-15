@@ -1,0 +1,58 @@
+{
+    "overview": {
+        "title": "Overnight Oats",
+        "courses": "Breakfast",
+        "categories": [
+            "Breakfast",
+            "Make Ahead",
+            "Vegetarian"
+        ],
+        "source": "",
+        "serving-size": 1,
+        "preparation-time": "5 minutes",
+        "cooking-time": "0 minutes"
+    },
+    "ingredients": {
+        "rolled-oats": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": ""
+        },
+        "milk": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": "any kind"
+        },
+        "greek-yogurt": {
+            "amount": 0.25,
+            "unit": "cup",
+            "note": ""
+        },
+        "chia-seeds": {
+            "amount": 1,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "honey": {
+            "amount": 1,
+            "unit": "tbsp",
+            "note": "or maple syrup"
+        },
+        "vanilla": {
+            "amount": 0.25,
+            "unit": "tsp",
+            "note": ""
+        },
+        "berries": {
+            "amount": 0.25,
+            "unit": "cup",
+            "note": "for topping"
+        }
+    },
+    "directions": [
+        "1. Add the oats, milk, yogurt, chia seeds, honey and vanilla to a jar and stir well.",
+        "2. Cover and refrigerate overnight, or for at least 4 hours.",
+        "3. Stir, top with berries and eat cold."
+    ],
+    "notes": "Set servings to 7 to make a whole week of breakfasts at once."
+}

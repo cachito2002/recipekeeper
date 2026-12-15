@@ -1,0 +1,53 @@
+{
+    "overview": {
+        "title": "Fresh Lemonade",
+        "courses": "Drink",
+        "categories": [
+            "Drink",
+            "Summer"
+        ],
+        "source": "",
+        "serving-size": 8,
+        "preparation-time": "15 minutes",
+        "cooking-time": "5 minutes"
+    },
+    "ingredients": {
+        "sugar": {
+            "amount": 1,
+            "unit": "cup",
+            "note": ""
+        },
+        "water": {
+            "amount": 1,
+            "unit": "cup",
+            "note": "for the syrup"
+        },
+        "lemon-juice": {
+            "amount": 1,
+            "unit": "cup",
+            "note": "about 6 lemons"
+        },
+        "cold-water": {
+            "amount": 6,
+            "unit": "cups",
+            "note": ""
+        },
+        "ice": {
+            "amount": 0,
+            "unit": "",
+            "note": "for serving"
+        },
+        "lemon-slices": {
+            "amount": 0,
+            "unit": "",
+            "note": "to garnish"
+        }
+    },
+    "directions": [
+        "1. Heat the sugar and 1 cup of water in a small pot, stirring until the sugar dissolves. Let the syrup cool.",
+        "2. Juice the lemons and strain out the seeds.",
+        "3. In a large pitcher, combine the syrup, lemon juice and cold water. Stir well.",
+        "4. Chill, then serve over ice with lemon slices."
+    ],
+    "notes": "Scale this one up for parties - the app will switch to quarts and gallons for you."
+}

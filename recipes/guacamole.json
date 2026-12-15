@@ -1,0 +1,59 @@
+{
+    "overview": {
+        "title": "Guacamole",
+        "courses": "Appetizer",
+        "categories": [
+            "Mexican",
+            "Dip",
+            "Vegetarian"
+        ],
+        "source": "",
+        "serving-size": 4,
+        "preparation-time": "10 minutes",
+        "cooking-time": "0 minutes"
+    },
+    "ingredients": {
+        "avocados": {
+            "amount": 3,
+            "unit": "",
+            "note": "ripe"
+        },
+        "lime-juice": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "red-onion": {
+            "amount": 0.25,
+            "unit": "cup",
+            "note": "finely diced"
+        },
+        "cilantro": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": "chopped"
+        },
+        "jalapeno": {
+            "amount": 1,
+            "unit": "",
+            "note": "seeded and minced"
+        },
+        "salt": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "note": ""
+        },
+        "tomato": {
+            "amount": 1,
+            "unit": "",
+            "note": "diced, optional"
+        }
+    },
+    "directions": [
+        "1. Cut the avocados in half, remove the pits and scoop the flesh into a bowl.",
+        "2. Mash with a fork to your preferred texture.",
+        "3. Stir in the lime juice, onion, cilantro, jalapeno and salt.",
+        "4. Fold in the tomato if using. Taste, adjust the salt and serve right away with chips."
+    ],
+    "notes": ""
+}
