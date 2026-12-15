@@ -1,0 +1,128 @@
+name: Release
+
+# Release pipeline: deploys to AWS EC2 with Terraform.
+# - Runs automatically after a successful Build on main (deploys that commit's image)
+# - Can also be run manually with any image tag (useful for rollbacks)
+
+on:
+  workflow_run:
+    workflows: [Build]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: Docker image tag to deploy (commit SHA). Leave blank for "latest".
+        required: false
+        default: ''
+
+# Never run two deploys against the same state at once
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  AWS_REGION: us-east-1
+  IMAGE_NAME: ${{ vars.DOCKERHUB_USERNAME }}/recipekeeper
+
+jobs:
+  deploy:
+    name: Terraform deploy to EC2
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    defaults:
+      run:
+        working-directory: terraform
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick image tag
+        id: tag
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+            TAG="${{ github.event.workflow_run.head_sha }}"
+          else
+            TAG="${{ inputs.image_tag }}"
+            [ -z "$TAG" ] && TAG=latest
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "Deploying $IMAGE_NAME:$TAG"
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-session-token: ${{ secrets.AWS_SESSION_TOKEN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Create Terraform state bucket if missing
+        id: state
+        run: |
+          ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
+          BUCKET="recipekeeper-tfstate-$ACCOUNT_ID"
+          if ! aws s3api head-bucket --bucket "$BUCKET" 2>/dev/null; then
+            if [ "$AWS_REGION" = "us-east-1" ]; then
+              aws s3api create-bucket --bucket "$BUCKET"
+            else
+              aws s3api create-bucket --bucket "$BUCKET" \
+                --create-bucket-configuration LocationConstraint="$AWS_REGION"
+            fi
+            aws s3api put-bucket-versioning --bucket "$BUCKET" \
+              --versioning-configuration Status=Enabled
+          fi
+          echo "bucket=$BUCKET" >> "$GITHUB_OUTPUT"
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.9.8
+          terraform_wrapper: false
+
+      - name: Terraform init
+        run: |
+          terraform init -input=false \
+            -backend-config="bucket=${{ steps.state.outputs.bucket }}" \
+            -backend-config="key=recipekeeper/terraform.tfstate" \
+            -backend-config="region=$AWS_REGION"
+
+      - name: Terraform validate
+        run: terraform validate
+
+      - name: Terraform apply
+        run: |
+          terraform apply -input=false -auto-approve \
+            -var="aws_region=$AWS_REGION" \
+            -var="docker_image=$IMAGE_NAME" \
+            -var="image_tag=${{ steps.tag.outputs.tag }}"
+
+      - name: Get app URL
+        id: url
+        run: echo "url=$(terraform output -raw app_url)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install test dependencies
+        working-directory: .
+        run: pip install -r requirements-dev.txt
+
+      - name: Wait for the app to come up
+        run: |
+          for i in $(seq 1 60); do
+            curl -sf "${{ steps.url.outputs.url }}health" > /dev/null && exit 0
+            echo "Waiting for ${{ steps.url.outputs.url }} ($i/60)..."
+            sleep 10
+          done
+          exit 1
+
+      - name: Run integration tests against the deployed app
+        working-directory: .
+        env:
+          BASE_URL: ${{ steps.url.outputs.url }}
+        run: pytest tests/integration/test_live_server.py -v
+
+      - name: Summary
+        run: |
+          echo "### Deployed ${IMAGE_NAME}:${{ steps.tag.outputs.tag }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "App URL: ${{ steps.url.outputs.url }}" >> "$GITHUB_STEP_SUMMARY"
