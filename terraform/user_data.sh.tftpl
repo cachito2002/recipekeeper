@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euxo pipefail
+
+# Install and start Docker
+dnf install -y docker
+systemctl enable --now docker
+
+# Pull and run the app; --restart always brings it back after a reboot
+docker pull ${image}
+docker rm -f recipekeeper || true
+docker run -d --name recipekeeper --restart always -p 80:8000 ${image}
