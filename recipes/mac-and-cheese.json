@@ -1,0 +1,65 @@
+{
+    "overview": {
+        "title": "Stovetop Mac and Cheese",
+        "courses": "Side Dish",
+        "categories": [
+            "Pasta",
+            "Vegetarian",
+            "Comfort Food"
+        ],
+        "source": "",
+        "serving-size": 6,
+        "preparation-time": "5 minutes",
+        "cooking-time": "20 minutes"
+    },
+    "ingredients": {
+        "elbow-macaroni": {
+            "amount": 1,
+            "unit": "lb",
+            "note": ""
+        },
+        "butter": {
+            "amount": 4,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "flour": {
+            "amount": 0.25,
+            "unit": "cup",
+            "note": ""
+        },
+        "milk": {
+            "amount": 3,
+            "unit": "cups",
+            "note": ""
+        },
+        "shredded-cheddar": {
+            "amount": 3,
+            "unit": "cups",
+            "note": ""
+        },
+        "salt": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "black-pepper": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "note": ""
+        },
+        "paprika": {
+            "amount": 0,
+            "unit": "",
+            "note": "to garnish"
+        }
+    },
+    "directions": [
+        "1. Cook the macaroni in salted water until al dente. Drain and set aside.",
+        "2. In the same pot, melt the butter over medium heat and whisk in the flour. Cook for 1 minute.",
+        "3. Slowly whisk in the milk and cook, stirring, until it thickens, about 5 minutes.",
+        "4. Turn off the heat and stir in the cheese until melted. Season with salt and pepper.",
+        "5. Stir in the macaroni and serve with a sprinkle of paprika."
+    ],
+    "notes": ""
+}

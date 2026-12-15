@@ -1,0 +1,74 @@
+{
+    "overview": {
+        "title": "Beef Tacos",
+        "courses": "Main Dish",
+        "categories": [
+            "Mexican",
+            "Quick"
+        ],
+        "source": "",
+        "serving-size": 4,
+        "preparation-time": "10 minutes",
+        "cooking-time": "15 minutes"
+    },
+    "ingredients": {
+        "ground-beef": {
+            "amount": 1,
+            "unit": "lb",
+            "note": ""
+        },
+        "chili-powder": {
+            "amount": 1,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "cumin": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "garlic-powder": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "note": ""
+        },
+        "salt": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "note": ""
+        },
+        "water": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": ""
+        },
+        "taco-shells": {
+            "amount": 8,
+            "unit": "",
+            "note": ""
+        },
+        "shredded-lettuce": {
+            "amount": 1,
+            "unit": "cup",
+            "note": ""
+        },
+        "shredded-cheddar": {
+            "amount": 1,
+            "unit": "cup",
+            "note": ""
+        },
+        "salsa": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": ""
+        }
+    },
+    "directions": [
+        "1. Brown the ground beef in a skillet over medium heat and drain the fat.",
+        "2. Stir in the chili powder, cumin, garlic powder, salt and water.",
+        "3. Simmer for 5 minutes, until the sauce thickens.",
+        "4. Warm the taco shells in the oven for a few minutes.",
+        "5. Fill the shells with beef and top with lettuce, cheese and salsa."
+    ],
+    "notes": ""
+}

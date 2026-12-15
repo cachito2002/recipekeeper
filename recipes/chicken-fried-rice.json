@@ -1,0 +1,70 @@
+{
+    "overview": {
+        "title": "Chicken Fried Rice",
+        "courses": "Main Dish",
+        "categories": [
+            "Asian",
+            "Rice",
+            "Quick"
+        ],
+        "source": "",
+        "serving-size": 4,
+        "preparation-time": "10 minutes",
+        "cooking-time": "15 minutes"
+    },
+    "ingredients": {
+        "vegetable-oil": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "chicken-breast": {
+            "amount": 1,
+            "unit": "lb",
+            "note": "diced"
+        },
+        "eggs": {
+            "amount": 2,
+            "unit": "",
+            "note": "beaten"
+        },
+        "frozen-peas-and-carrots": {
+            "amount": 1,
+            "unit": "cup",
+            "note": ""
+        },
+        "garlic": {
+            "amount": 2,
+            "unit": "cloves",
+            "note": "minced"
+        },
+        "cooked-rice": {
+            "amount": 4,
+            "unit": "cups",
+            "note": "day-old works best"
+        },
+        "soy-sauce": {
+            "amount": 3,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "sesame-oil": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "green-onions": {
+            "amount": 3,
+            "unit": "",
+            "note": "sliced"
+        }
+    },
+    "directions": [
+        "1. Heat 1 tablespoon of oil in a large skillet or wok over medium-high heat. Cook the chicken until no longer pink, then set aside.",
+        "2. Add the eggs to the pan, scramble until just set, and set aside with the chicken.",
+        "3. Add the remaining oil, the peas and carrots and the garlic. Cook for 2 minutes.",
+        "4. Add the rice and stir-fry for 3 to 4 minutes, until heated through.",
+        "5. Stir in the soy sauce, sesame oil, chicken and eggs. Top with green onions and serve."
+    ],
+    "notes": ""
+}

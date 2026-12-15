@@ -1,0 +1,68 @@
+{
+    "overview": {
+        "title": "Caesar Salad",
+        "courses": "Salad",
+        "categories": [
+            "Salad",
+            "Quick"
+        ],
+        "source": "",
+        "serving-size": 4,
+        "preparation-time": "15 minutes",
+        "cooking-time": "0 minutes"
+    },
+    "ingredients": {
+        "romaine-lettuce": {
+            "amount": 2,
+            "unit": "heads",
+            "note": "chopped"
+        },
+        "mayonnaise": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": ""
+        },
+        "lemon-juice": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "dijon-mustard": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "garlic": {
+            "amount": 1,
+            "unit": "clove",
+            "note": "minced"
+        },
+        "worcestershire-sauce": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "parmesan-cheese": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": "grated"
+        },
+        "croutons": {
+            "amount": 1.5,
+            "unit": "cups",
+            "note": ""
+        },
+        "black-pepper": {
+            "amount": 0,
+            "unit": "",
+            "note": "to taste"
+        }
+    },
+    "directions": [
+        "1. Whisk the mayonnaise, lemon juice, mustard, garlic and Worcestershire sauce together for the dressing.",
+        "2. Stir half of the parmesan into the dressing.",
+        "3. Toss the romaine with the dressing until coated.",
+        "4. Top with croutons, the rest of the parmesan and black pepper. Serve right away."
+    ],
+    "notes": ""
+}
