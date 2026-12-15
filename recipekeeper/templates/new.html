@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Add a recipe{% endblock %}
+{% block content %}
+<h1>Add a recipe</h1>
+{% if errors %}
+<div class="error" role="alert">
+  <p>Please fix the following:</p>
+  <ul>{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+<form class="recipe-form" method="post">
+  <label>Title <input name="title" required value="{{ form.title }}"></label>
+  <div class="row">
+    <label>Servings <input name="servings" type="number" min="1" required value="{{ form.servings or 4 }}"></label>
+    <label>Course <input name="course" placeholder="Main Dish" value="{{ form.course }}"></label>
+  </div>
+  <div class="row">
+    <label>Prep time <input name="prep_time" placeholder="10 minutes" value="{{ form.prep_time }}"></label>
+    <label>Cook time <input name="cook_time" placeholder="20 minutes" value="{{ form.cook_time }}"></label>
+  </div>
+  <label>Categories <input name="categories" placeholder="Italian, Pasta" value="{{ form.categories }}"></label>
+  <label>Ingredients <span class="hint">one per line: amount | unit | name | note</span>
+    <textarea name="ingredients" rows="7" placeholder="1 1/2 | cups | flour | sifted&#10;2 | | eggs |">{{ form.ingredients }}</textarea>
+  </label>
+  <label>Directions <span class="hint">one step per line</span>
+    <textarea name="directions" rows="6">{{ form.directions }}</textarea>
+  </label>
+  <label>Source URL <input name="source" type="url" value="{{ form.source }}"></label>
+  <label>Notes <textarea name="notes" rows="2">{{ form.notes }}</textarea></label>
+  <button type="submit">Save recipe</button>
+</form>
+{% endblock %}

@@ -1,0 +1,69 @@
+{
+    "overview": {
+        "title": "Chocolate Chip Cookies",
+        "courses": "Dessert",
+        "categories": [
+            "Cookies",
+            "Chocolate"
+        ],
+        "source": "",
+        "serving-size": 24,
+        "preparation-time": "15 minutes",
+        "cooking-time": "10 minutes"
+    },
+    "ingredients": {
+        "butter": {
+            "amount": 1,
+            "unit": "cup",
+            "note": "softened"
+        },
+        "brown-sugar": {
+            "amount": 0.75,
+            "unit": "cup",
+            "note": "packed"
+        },
+        "white-sugar": {
+            "amount": 0.5,
+            "unit": "cup",
+            "note": ""
+        },
+        "eggs": {
+            "amount": 2,
+            "unit": "",
+            "note": ""
+        },
+        "vanilla": {
+            "amount": 2,
+            "unit": "tsp",
+            "note": ""
+        },
+        "flour": {
+            "amount": 2.25,
+            "unit": "cups",
+            "note": ""
+        },
+        "baking-soda": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "salt": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "chocolate-chips": {
+            "amount": 2,
+            "unit": "cups",
+            "note": ""
+        }
+    },
+    "directions": [
+        "1. Preheat the oven to 375 degrees F.",
+        "2. Cream the butter and both sugars until fluffy. Beat in the eggs and vanilla.",
+        "3. Mix in the flour, baking soda and salt, then fold in the chocolate chips.",
+        "4. Drop rounded tablespoons of dough onto ungreased baking sheets.",
+        "5. Bake for 9 to 11 minutes, until the edges are golden. Cool on the pan for 2 minutes."
+    ],
+    "notes": ""
+}

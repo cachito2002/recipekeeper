@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}{{ recipe.title }}{% endblock %}
+{% block content %}
+<article class="recipe">
+  <p><a href="{{ url_for('index') }}">&larr; All recipes</a></p>
+  <h1>{{ recipe.title }}</h1>
+  <p class="meta">
+    {% if recipe.course %}{{ recipe.course }} · {% endif %}
+    {% if recipe.prep_time %}Prep {{ recipe.prep_time }} · {% endif %}
+    {% if recipe.cook_time %}Cook {{ recipe.cook_time }} · {% endif %}
+    Original recipe serves {{ recipe.servings }}
+  </p>
+  <p class="tags">{% for c in recipe.categories %}<span class="tag">{{ c }}</span>{% endfor %}</p>
+
+  <form class="scaler" method="get">
+    <label for="servings">Servings</label>
+    <input id="servings" name="servings" type="number" min="1" max="{{ max_servings }}" value="{{ servings }}">
+    <button type="submit">Scale recipe</button>
+  </form>
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+
+  <div class="recipe-body">
+    <section>
+      <h2>Ingredients <span class="sub">for {{ servings }} serving{{ 's' if servings != 1 }}</span></h2>
+      <ul class="ingredients">
+        {% for i in ingredients %}
+        <li><span class="qty">{{ i.display }}</span> {{ i.name }}{% if i.note %} <span class="note">({{ i.note }})</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </section>
+    <section>
+      <h2>Directions</h2>
+      <ol class="directions">
+        {% for step in recipe.directions %}<li>{{ step }}</li>{% endfor %}
+      </ol>
+      {% if recipe.notes %}<p class="note">{{ recipe.notes }}</p>{% endif %}
+      {% if recipe.source %}<p class="meta">Source: <a href="{{ recipe.source }}" rel="noopener">{{ recipe.source }}</a></p>{% endif %}
+    </section>
+  </div>
+</article>
+{% endblock %}
