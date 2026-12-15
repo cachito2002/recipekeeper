@@ -1,0 +1,64 @@
+{
+    "overview": {
+        "title": "Buttermilk Pancakes",
+        "courses": "Breakfast",
+        "categories": [
+            "Breakfast",
+            "Quick"
+        ],
+        "source": "",
+        "serving-size": 4,
+        "preparation-time": "10 minutes",
+        "cooking-time": "15 minutes"
+    },
+    "ingredients": {
+        "flour": {
+            "amount": 2,
+            "unit": "cups",
+            "note": ""
+        },
+        "sugar": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "baking-powder": {
+            "amount": 2,
+            "unit": "tsp",
+            "note": ""
+        },
+        "baking-soda": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "note": ""
+        },
+        "salt": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "note": ""
+        },
+        "buttermilk": {
+            "amount": 2,
+            "unit": "cups",
+            "note": ""
+        },
+        "eggs": {
+            "amount": 2,
+            "unit": "",
+            "note": ""
+        },
+        "butter": {
+            "amount": 3,
+            "unit": "tbsp",
+            "note": "melted"
+        }
+    },
+    "directions": [
+        "1. Whisk the flour, sugar, baking powder, baking soda and salt in a large bowl.",
+        "2. In another bowl whisk the buttermilk, eggs and melted butter.",
+        "3. Pour the wet ingredients into the dry and stir until just combined; small lumps are fine.",
+        "4. Heat a lightly oiled griddle over medium heat.",
+        "5. Pour 1/4 cup of batter per pancake and cook until bubbles form, then flip and cook until golden."
+    ],
+    "notes": ""
+}

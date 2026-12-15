@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Recipes{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Your recipes, scaled to any crowd</h1>
+  <p>Pick a recipe, set how many people you're feeding, and RecipeKeeper does the math and the unit conversions.</p>
+</section>
+
+<form class="search" method="get" action="{{ url_for('index') }}" role="search">
+  <label class="visually-hidden" for="q">Search recipes</label>
+  <input id="q" name="q" type="search" placeholder="Search by name or ingredient" value="{{ q }}">
+  <label class="visually-hidden" for="category">Category</label>
+  <select id="category" name="category">
+    <option value="">All categories</option>
+    {% for c in categories %}
+    <option value="{{ c }}" {% if c|lower == category|lower %}selected{% endif %}>{{ c }}</option>
+    {% endfor %}
+  </select>
+  <button type="submit">Search</button>
+</form>
+
+{% if recipes %}
+<ul class="recipe-grid">
+  {% for r in recipes %}
+  <li class="card">
+    <a href="{{ url_for('recipe_detail', slug=r.slug) }}">
+      <h2>{{ r.title }}</h2>
+      <p class="meta">{{ r.course }}{% if r.course %} · {% endif %}Serves {{ r.servings }}</p>
+      <p class="tags">{% for c in r.categories %}<span class="tag">{{ c }}</span>{% endfor %}</p>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty">No recipes match your search.</p>
+{% endif %}
+{% endblock %}

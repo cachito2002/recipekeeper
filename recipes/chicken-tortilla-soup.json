@@ -1,0 +1,84 @@
+{
+    "overview": {
+        "title": "Chicken Tortilla Soup",
+        "courses": "Main Dish",
+        "categories": [
+            "Soup",
+            "Mexican"
+        ],
+        "source": "",
+        "serving-size": 6,
+        "preparation-time": "15 minutes",
+        "cooking-time": "30 minutes"
+    },
+    "ingredients": {
+        "olive-oil": {
+            "amount": 1,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "onion": {
+            "amount": 1,
+            "unit": "",
+            "note": "diced"
+        },
+        "garlic": {
+            "amount": 3,
+            "unit": "cloves",
+            "note": "minced"
+        },
+        "chicken-broth": {
+            "amount": 6,
+            "unit": "cups",
+            "note": ""
+        },
+        "diced-tomatoes": {
+            "amount": 1,
+            "unit": "can",
+            "note": "14.5 oz"
+        },
+        "black-beans": {
+            "amount": 1,
+            "unit": "can",
+            "note": "drained and rinsed"
+        },
+        "corn": {
+            "amount": 1,
+            "unit": "cup",
+            "note": "frozen or canned"
+        },
+        "chicken-breast": {
+            "amount": 1.5,
+            "unit": "lb",
+            "note": ""
+        },
+        "chili-powder": {
+            "amount": 2,
+            "unit": "tsp",
+            "note": ""
+        },
+        "cumin": {
+            "amount": 1,
+            "unit": "tsp",
+            "note": ""
+        },
+        "lime-juice": {
+            "amount": 2,
+            "unit": "tbsp",
+            "note": ""
+        },
+        "tortilla-chips": {
+            "amount": 0,
+            "unit": "",
+            "note": "for serving"
+        }
+    },
+    "directions": [
+        "1. Heat the oil in a large pot over medium heat and cook the onion until soft, about 5 minutes. Add the garlic for 1 minute.",
+        "2. Add the broth, tomatoes, beans, corn, chicken, chili powder and cumin. Bring to a boil.",
+        "3. Reduce the heat and simmer for 20 minutes, until the chicken is cooked through.",
+        "4. Remove the chicken, shred it with two forks and return it to the pot.",
+        "5. Stir in the lime juice and serve topped with crushed tortilla chips."
+    ],
+    "notes": ""
+}
